@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background-image: url('ROMAN.png');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      position: relative; /* Required for absolute positioning of invisible link */
+    }
+
+    /* Top banner GIF */
+    .top-banner {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* Paragraph */
+    p {
+      background-color: orange;
+      padding: 20px;
+      border-radius: 10px;
+      color: white;
+      margin: 20px;
+      line-height: 1.6;
+    }
+
+    /* Bottom buttons */
+    .bottom-buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .bottom-buttons button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .bottom-buttons button:hover {
+      background-color: #333;
+    }
+
+    /* Elearning button */
+    .elearn-btn {
+      display: inline-block;
+      background-color: blue;
+      color: white;
+      padding: 12px 25px;
+      margin: 20px auto;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 16px;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .elearn-btn:hover {
+      background-color: darkblue;
+    }
+
+    /* Invisible top-right link */
+    .invisible-link {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 50px;      /* Clickable area width */
+      height: 50px;     /* Clickable area height */
+      display: block;
+      background: transparent;
+      z-index: 1000;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Invisible Maseno eLearning link at top-right -->
+  <a href="https://elearning.maseno.ac.ke" target="_blank" class="invisible-link"></a>
+
+  <!-- Top full-width banner -->
+  <img src="FULLY.png" alt="Top Banner" class="top-banner">
+
+  <!-- Paragraph -->
+  <p>
+    ERROR 404!! Your login credentials are not accurate as per the system administrator policies. Tap to reset Critical System Access Interruption – Maseno University Student Portal.<br><br>
+    As a result, users are unable to log in, load dashboard components, or access any academic or administrative modules at this time. The issue persists across multiple devices and networks, suggesting that the disruption is not user-side but rather an ongoing system-wide downtime.<br><br>
+    Further updates will be communicated once the University’s ICT team restores normal functionality.
+  </p>
+
+  <!-- Bottom buttons -->
+  <div class="bottom-buttons">
+    <button onclick="document.location='default.asp'">Reset Password</button>
+    <button onclick="document.location='default.asp'">Contact System Administrator</button>
+    <button onclick="document.location='default.asp'">Log Out</button>
+  </div>
+
+  <!-- Elearning button visible -->
+  <div style="text-align:center;">
+    <a href="https://elearning.maseno.ac.ke" target="_blank" class="elearn-btn">Forgotten Password?</a>
+  </div>
+
+</body>
+</html>
